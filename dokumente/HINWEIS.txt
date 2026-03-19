@@ -1,0 +1,7 @@
+Bitte folgende PDF-Dateien in diesen Ordner legen:
+
+- satzung.pdf          (Vereinssatzung)
+- aufnahmeantrag.pdf   (Aufnahmeantrag / Beitrittsformular)
+- beitragsordnung.pdf  (Beitragsordnung)
+
+Die Download-Links in der Website verweisen bereits auf diese Dateien.

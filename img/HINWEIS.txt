@@ -1,0 +1,2 @@
+Bitte das Vereinslogo als "logo.png" in diesen Ordner legen.
+Empfehlung: Höhe ca. 80–120px, transparenter Hintergrund (PNG).

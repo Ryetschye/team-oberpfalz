@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.facebook.com)",
+      "WebFetch(domain:www.ausdauerakademie.de)",
+      "Bash(dir /c/Users/richie/src/team-oberpfalz)",
+      "Bash(test -d /c/Users/richie/src/team-oberpfalz)",
+      "Bash(git -C \"C:/Users/richie/src/team-oberpfalz\" status)",
+      "Bash(git -C \"C:/Users/richie/src/team-oberpfalz\" log --oneline -5)",
+      "Bash(git -C \"C:\\\\Users\\\\richie\\\\src\\\\team-oberpfalz\" status)"
+    ]
+  }
+}
