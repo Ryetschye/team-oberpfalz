@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Impressum des Team Oberpfalz e.V. – Angaben gemäß § 5 TMG.">
+  <title>Impressum – Team Oberpfalz e.V.</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="site-logo">
+        <img src="img/logo.webp" alt="Team Oberpfalz e.V. Logo" onerror="this.style.display='none'">
+        <span class="site-logo__text"><span>TEAM</span> oberpfalz e.V.</span>
+      </a>
+      <button class="nav-toggle" aria-label="Navigation öffnen" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="main-nav">
+        <a href="index.html#ueber-uns">Verein</a>
+        <a href="index.html#vorstand">Vorstand</a>
+        <a href="index.html#mitgliedschaft">Mitgliedschaft</a>
+        <a href="index.html#dokumente">Dokumente</a>
+        <a href="triathlon-weiden.html" class="nav-highlight">Triathlon Weiden</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== IMPRESSUM ===== -->
+  <section class="section">
+    <div class="container">
+      <h1 class="section__title">Impressum</h1>
+      <p class="section__subtitle">Angaben gemäß § 5 TMG</p>
+
+      <div class="membership-box" style="max-width: 600px;">
+        <address style="font-style: normal; line-height: 1.8;">
+          <strong>Team Oberpfalz e.V.</strong><br>
+          1. Vorstand: Pierre Jander<br>
+          Tannenbergstr. 16<br>
+          92637 Weiden<br><br>
+          <strong>E-Mail:</strong>
+          <a href="mailto:vorstand@team-oberpfalz.de">vorstand@team-oberpfalz.de</a><br>
+          <strong>Telefon:</strong>
+          <a href="tel:+4916097346414">0160 / 97346414</a>
+        </address>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-col__title">Team Oberpfalz e.V.</div>
+          <address>
+            Tannenbergstr. 16<br>
+            92637 Weiden i.d. Oberpfalz
+          </address>
+          <p style="margin-top: 0.5rem;">
+            <a href="mailto:vorstand@team-oberpfalz.de">vorstand@team-oberpfalz.de</a>
+          </p>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col__title">Navigation</div>
+          <a href="index.html#ueber-uns">Über uns</a>
+          <a href="index.html#vorstand">Vorstand</a>
+          <a href="index.html#mitgliedschaft">Mitgliedschaft</a>
+          <a href="index.html#dokumente">Dokumente</a>
+          <a href="triathlon-weiden.html">Triathlon Weiden</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col__title">Links</div>
+          <a href="https://www.facebook.com/groups/177439375608496" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.ausdauerakademie.de" target="_blank" rel="noopener">ausdauerakademie.de</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Team Oberpfalz e.V.</span>
+        <span>
+          <a href="impressum.html">Impressum</a> &nbsp;|&nbsp;
+          <a href="datenschutz.html">Datenschutz</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile navigation toggle
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('main-nav');
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+    // Close nav on link click (mobile)
+    nav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded', false);
+      });
+    });
+  </script>
+
+</body>
+</html>
